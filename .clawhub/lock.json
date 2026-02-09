@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "skills": {
+    "agent-browser": {
+      "version": "0.2.0",
+      "installedAt": 1770374361221
+    },
+    "caldav-calendar": {
+      "version": "1.0.1",
+      "installedAt": 1770637048302
+    },
+    "microsoft-excel": {
+      "version": "1.0.1",
+      "installedAt": 1770637170279
+    },
+    "automation-workflows": {
+      "version": "0.1.0",
+      "installedAt": 1770637421586
+    },
+    "browser-automation": {
+      "version": "1.0.1",
+      "installedAt": 1770637446317
+    },
+    "self-improving-agent": {
+      "version": "1.0.5",
+      "installedAt": 1770639879792
+    },
+    "weather": {
+      "version": "1.0.0",
+      "installedAt": 1770639914208
+    },
+    "auto-updater": {
+      "version": "1.0.0",
+      "installedAt": 1770639975523
+    },
+    "diagram-generator": {
+      "version": "1.1.1",
+      "installedAt": 1770640294900
+    },
+    "pptx": {
+      "version": "0.1.0",
+      "installedAt": 1770640417640
+    },
+    "mission-control": {
+      "version": "2.2.1",
+      "installedAt": 1770642207981
+    }
+  }
+}
